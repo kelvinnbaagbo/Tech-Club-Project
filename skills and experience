@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Skills and Experience</title>
+</head>
+<body>
+    <h1>My Skill and Experience</h1>
+    <table border="1" cellpadding="10">
+        <thead>
+            <tr>
+                <th>skill</th>
+                <th>level</th>
+                <th>years</th>
+            </tr>
+            <tr>
+                <tbody>
+                    <tr>
+                        <td>HTML</td>
+                        <td>Beginner</td>
+                        <td>1 week</td>
+                    </tr>
+                    <tr>
+                        <td>Css</td>
+                        <td>Beginner</td>
+                        <td>0</td>
+                    </tr>
+                    <tr>
+                        <td colspan="3"><strong>Currently Learning</strong></td>
+                    </tr>
+                    <tr>
+                        <td rowspan="2">HTML tables</td>
+                        <td>Basic</td>
+                        <td>2 week</td>
+                    </tr>
+                    <tr>
+                        <td>HTML form, attributes, actions,and required</td>
+                        <td>1 week</td>
+                    </tr>
+                </tbody>
+                <table>
+                    <hr>
+                    <h2>MY Media</h2>
+                    <h3>Video</h3>
+                    <video controls width="400">
+                        <source src="videos/YTDown.com_YouTube_Gunna-forever-be-mine-feat-Wizkid-Offici_Media_HX2cgqnbk1A_001_1080p.mp4" type="video/mp4">
+                    </video><br>
+                    <h3>audio</h3>
+                    <audio controls>
+                        <source src="audio/10 Borrowed Love (feat. Swae Lee & Wizkid) - (SongsLover.com).mp3" type="audio/mp3">
+                    </audio><br>
+                    <h3>Youtube Videos</h3>
+                </table>
+            </tr>
+        </thead>
+    </table>
+</body>
